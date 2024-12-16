@@ -1,4 +1,5 @@
-- [Favoriya の開発](https://github.com/Neos21/pseudo)に関すること
-- [Favoriya 利用](https://pseudo.neos21.net/)上の詳細な仕様に関する説明
+[Favoriya](https://pseudo.neos21.net) は、[@Neos21](https://neos21.net) が作成している SNS です。
 
-あたりを書いておきます。
+## Favoriya 利用に関して
+
+## Favoriya 開発に関して
