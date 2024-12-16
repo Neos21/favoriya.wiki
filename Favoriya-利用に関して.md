@@ -20,7 +20,7 @@
 
 ## 連絡先
 
-- 利用に際してお困りの点や不明点・要望などがありましたら、以下のような方法で管理者 @Neos21 にご連絡ください
+- 利用に際してお困りの点や不明点・要望などがありましたら、以下のような方法で作成者 @Neos21 にご連絡ください
     - Favoriya 内で投稿する (要ユーザ登録・匿名投稿可能)
     - Favoriya の [GitHub Discussions](https://github.com/Neos21/pseudo/discussions) に書き込む (要 GitHub アカウント)
     - Favoriya の [GitHub Issues](https://github.com/Neos21/pseudo/issues) に Issue として登録する (要 GitHub アカウント)
