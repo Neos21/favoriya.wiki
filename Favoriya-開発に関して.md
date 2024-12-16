@@ -12,7 +12,7 @@ Favoriya は **生成 AI による機能提案・設計・コード出力を利�
 作成者の個人的目標としては、本プロジェクトを通じて今まで苦手だった React アプリの実装力を付けられれば良いなーと思っているくらいです。
 
 
-## 開発予定の機能は「GitHub Issues」で管理
+# 開発予定の機能は「GitHub Issues」で管理
 
 今後開発していく予定の機能は [GitHub Issues](https://github.com/Neos21/pseudo/issues) に挙げてていきます。
 
