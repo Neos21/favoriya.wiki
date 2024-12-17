@@ -1,6 +1,6 @@
 <h1 align="center"><a href="https://pseudo.neos21.net">Favoriya</a></h1>
 
-[Favoriya](https://pseudo.neos21.net) は、[@Neos21](https://neos21.net) が作成している SNS です。
+**[Favoriya](https://pseudo.neos21.net)** は、[@Neos21](https://neos21.net) が作成している SNS です。
 
 　
 
