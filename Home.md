@@ -12,3 +12,5 @@
 　
 
 ## [Favoriya 開発に関して](https://github.com/Neos21/pseudo/wiki/Favoriya-%E9%96%8B%E7%99%BA%E3%81%AB%E9%96%A2%E3%81%97%E3%81%A6)
+
+- Issues 登録、Contribute オナシャス!!
