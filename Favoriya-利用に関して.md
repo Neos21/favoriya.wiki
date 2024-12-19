@@ -1,9 +1,9 @@
-現在稼動している [Favoriya](https://pseudo.neos21.net) の利用に関して記します。
+現在稼動している [Favoriya](https://favoriya.neos21.net) の利用に関して記します。
 
 
 # アカウント登録・削除について
 
-- [アカウント登録](https://pseudo.neos21.net/signup)は任意のユーザ ID とパスワードで行えます
+- [アカウント登録](https://favoriya.neos21.net/signup)は任意のユーザ ID とパスワードで行えます
 - 入力されたパスワードは、bcryptjs というツールを使用してハッシュ化した文字列を DB 管理しています。コレは **復号が不可能** な文字列です
     - ですが念のため、このアプリ固有のパスワード文字列を採用して登録なさることをオススメします
 - ログイン後の設定画面でアカウントの削除機能を用意してあります。コレにより、ユーザ情報・投稿データ・アバター画像など全ての情報が物理削除されます
@@ -22,6 +22,6 @@
 
 - 利用に際してお困りの点や不明点・要望などがありましたら、以下のような方法で作成者 @Neos21 にご連絡ください
     - Favoriya 内で投稿する (要ユーザ登録・匿名投稿可能)
-    - Favoriya の [GitHub Discussions](https://github.com/Neos21/pseudo/discussions) に書き込む (要 GitHub アカウント)
-    - Favoriya の [GitHub Issues](https://github.com/Neos21/pseudo/issues) に Issue として登録する (要 GitHub アカウント)
+    - Favoriya の [GitHub Discussions](https://github.com/Neos21/favoriya/discussions) に書き込む (要 GitHub アカウント)
+    - Favoriya の [GitHub Issues](https://github.com/Neos21/favoriya/issues) に Issue として登録する (要 GitHub アカウント)
     - @Neos21 が運営する [懐かし掲示板 BBS](https://legacy-of-bbs.pages.dev) に書き込む (ユーザ登録不要)
