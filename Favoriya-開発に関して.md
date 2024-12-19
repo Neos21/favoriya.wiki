@@ -14,6 +14,6 @@ Favoriya は **生成 AI による機能提案・設計・コード出力を利�
 
 # 開発予定の機能は「GitHub Issues」で管理
 
-今後開発していく予定の機能は [GitHub Issues](https://github.com/Neos21/pseudo/issues) に挙げてていきます。
+今後開発していく予定の機能は [GitHub Issues](https://github.com/Neos21/favoriya/issues) に挙げてていきます。
 
 GitHub アカウントをお持ちの方に限られてしまいますが、機能の追加・改善要望などがあれば、お気軽に Issues を書き込んでください。もちろん、Favoriya 内での投稿や、別の SNS 等で @Neos21 にコンタクトを取っていただいても結構です。
