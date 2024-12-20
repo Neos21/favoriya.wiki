@@ -1,6 +1,4 @@
-# 想定 FAQ
-
-## 登録時にメールアドレスは必須にしないの？
+# 登録時にメールアドレスは必須にしないの？
 
 以下の考え方により、必須にはしません。将来的に、任意で入力設定可能な項目にはするかもしれません。
 
@@ -8,7 +6,7 @@
 - メール送信を伴う実装はまことに面倒なため、メルアドを聞いて何かする処理を入れたくない
 
 
-## ActivityPub (Mastodon・Misskey)・AT Protocol (Bluesky) など、他 SNS との連携はしないの？
+# ActivityPub (Mastodon・Misskey)・AT Protocol (Bluesky) など、他 SNS との連携はしないの？
 
 - 他 SNS との連携は、今のところやる気がありません
     - ActivityPub については以前 [Mastodon もどき](https://github.com/Neos21/neos-activity-pub) を自作して気が済んでいることもあり…
