@@ -1,4 +1,4 @@
-Favoriya の主な機能・特徴を説明します。
+[Favoriya](https://favoriya.neos21.net) の主な機能・特徴を説明します。
 
 - Twitter っぽい、Mastodon っぽい、Misskey っぽい、マイクロブログ形式のサービスです
 - メルアド不要で登録可能
